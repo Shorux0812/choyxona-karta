@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "socket.io": "^4.8.1"
+  },
+  "description": "36 kartali \"4 talik\" o'yini — online (Node.js + Socket.IO) va lokal rejim",
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "src/server.js",
+  "name": "tort-talik",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js",
+    "build:single": "node scripts/build-single.mjs",
+    "telegram": "node -e \"import('./src/telegram.js').then(m=>{const b=m.startTelegramBotFromEnv(); if(!b){console.error('TELEGRAM_BOT_TOKEN va WEBAPP_URL kerak'); process.exit(1);}})\""
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

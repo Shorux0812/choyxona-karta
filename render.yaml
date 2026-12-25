@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: choyxona-karta
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: WEBAPP_URL
+        sync: false
+      - key: BOT_USERNAME
+        value: choyxona_karta_bot
