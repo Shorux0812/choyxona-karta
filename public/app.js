@@ -236,7 +236,7 @@ function renderHome() {
     <div class="segmented" role="tablist">
       ${SINGLE_FILE ? '' : `<button data-action="tab" data-value="online" class="${ui.tab === 'online' ? 'active' : ''}">Online</button>`}
       <button data-action="tab" data-value="computer" class="${ui.tab === 'computer' ? 'active' : ''}">Kompyuter</button>
-      <button data-action="tab" data-value="local" class="${ui.tab === 'local' ? 'active' : ''}">Bitta telefon</button>
+      <button data-action="tab" data-value="friends" class="${ui.tab === 'friends' ? 'active' : ''}">Do'stlar orqali</button>
     </div>
 
     ${ui.tab === 'computer' ? `
